@@ -1,4 +1,4 @@
-# Hi, I'm Rafeef 
+# Hi, I'm Rafif Rezeq 
 
 **Software Engineer**, always evolving in the era of AI.
 MSc Computer Science student at the University of L'Aquila (Advanced Software Engineering).
@@ -15,7 +15,7 @@ MSc Computer Science student at the University of L'Aquila (Advanced Software En
 ```mermaid
 flowchart LR
     A["BSc Computer Systems Engineering<br/>Al-Azhar University"] --> B["Web Developer<br/>Frontend · Laravel"]
-    B --> C["Building with AI<br/>Python"]
+    B --> C["AI Projects<br/>"]
     C --> D["MSc Computer Science<br/>University of L'Aquila"]
     D --> E[" AI Engineer"]
     style D fill:#2563eb,color:#fff
