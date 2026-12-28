@@ -1,23 +1,30 @@
-<h1 align="center">Hi 👋, I'm Rafeef Rezeq</h1>
-<h3 align="center">A passionate Backend developer from Palestine and I'm looking forward to be full stack developer</h3>
+# Hi, I'm Rafeef 👋
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=rafeef2rizq&label=Profile%20views&color=0e75b6&style=flat" alt="rafeef2rizq" /> </p>
+MSc Computer Science student at the University of L'Aquila (Advanced Software Engineering).
+Software Engineer, always evolving in the era of AI.
 
-- 🌱 I’m currently learning **Laravel,Vue.js**
+> *Prima i linguaggi di programmazione, ora l'italiano: sto ancora compilando...* 🇮🇹
 
-- 💬 Ask me about **Laravel,javascript,php,css**
+## 🗺 My Journey
+```mermaid
+flowchart LR
+    A["BSc Computer Systems Engineering<br/>Al-Azhar University"] --> B["Full-stack Developer<br/>Laravel · Vue.js"]
+    B --> C["AI Projects<br/>Python"]
+    C --> D["MSc Computer Science<br/>University of L'Aquila"]
+    D --> E["🎯 AI Engineer"]
+    style D fill:#2563eb,color:#fff
+    style E stroke-dasharray: 5 5
+```
 
-- 📫 How to reach me **rfyfrzq7@gmail.com**
+## 🚀 AI Projects
+🚧 *Work in progress. New projects coming soon.*
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+## 🛠 Tech Stack
+**AI:** RAG · MCP · LangChain 
+**Languages:** Python · PHP
+**Backend & Web:** FastAPI · Laravel · Vue.js
+**Databases:** MySQL · PostgreSQL
+**DevOps & Cloud:** Docker · Git & CI/CD · Cloud Deployment
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://laravel.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-plain-wordmark.svg" alt="laravel" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=rafeef2rizq&show_icons=true&locale=en&layout=compact" alt="rafeef2rizq" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=rafeef2rizq&show_icons=true&locale=en" alt="rafeef2rizq" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=rafeef2rizq&" alt="rafeef2rizq" /></p>
+## 📫 Reach me
+[Portfolio](https://rafeef-portfolio.vercel.app) · [LinkedIn](https://linkedin.com/in/rafeefrezeq)
