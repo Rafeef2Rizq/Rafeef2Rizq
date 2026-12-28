@@ -17,7 +17,7 @@ flowchart LR
     A["BSc Computer Systems Engineering<br/>Al-Azhar University"] --> B["Web Developer<br/>Frontend · Laravel"]
     B --> C["AI Projects<br/>"]
     C --> D["MSc Computer Science<br/>University of L'Aquila"]
-    D --> E[" AI Engineer"]
+    D --> E[" Loading ..."]
     style D fill:#2563eb,color:#fff
     style E stroke-dasharray: 5 5
 ```
