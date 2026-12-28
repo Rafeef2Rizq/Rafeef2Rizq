@@ -1,6 +1,6 @@
 # Hi, I'm Rafif Rezeq 
 
-**Software Engineer**, always evolving in the era of AI.
+**Software Engineer**, always evolving in the era of AI.<br>
 MSc Computer Science student at the University of L'Aquila (Advanced Software Engineering).
 
 > *Prima i linguaggi di programmazione, ora l'italiano: sto ancora compilando...* 🇮🇹
